@@ -1,0 +1,36 @@
+/* Styles for the container holding all user details */
+.user-container {
+    max-width: 90%;
+    margin: 0 auto; /* Center align the container */
+    padding: 20px;
+    background-color: #f9f9f9;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+
+/* Styles for each user item */
+.user-item {
+    padding: 15px;
+    margin-bottom: 20px;
+    background-color: #fff;
+    border-left: 4px solid #007bff; /* Blue accent */
+    border-radius: 4px;
+}
+
+/* Styles for the text elements */
+.user-item p {
+    margin: 5px 0;
+    color: #333;
+}
+
+/* Make the labels (like 'User Id', 'Item Id') bold */
+.user-item p strong {
+    color: #007bff;
+}
+
+/* Horizontal rule styling */
+.user-item hr {
+    border: none;
+    border-top: 1px solid #ddd;
+    margin-top: 15px;
+}
